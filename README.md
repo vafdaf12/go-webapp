@@ -4,11 +4,8 @@ This repository sets up the boilerplate for a Vite app and Go API embedded into 
 
 ## Development
 
-```sh
-just generate # Generates API boilerplate and UI types
-just dev      # Starts API and UI dev servers
-just build    # Builds the final binary for the project
-```
+Development is managed using [`justfile`](https://github.com/casey/just). Run `just --list` to see the list of project scripts
+
 
 **Important Files:**
 
